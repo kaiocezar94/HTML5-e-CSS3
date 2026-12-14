@@ -70,7 +70,7 @@ Também serviu para desenvolver a capacidade de resolver problemas de layout atr
 🔗 Projeto
 
 🌐 Visualizar o projeto:
-[Adicionar aqui o link para o GitHub Pages]
+[https://kaiocezar94.github.io/HTML5-e-CSS3/index.html]
 
 📁 Repositório:
 [https://github.com/kaiocezar94/HTML5-e-CSS3]
